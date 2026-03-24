@@ -1,0 +1,7 @@
+.mvn/
+.project
+.settings/
+.classpath
+target/
+allure-results/
+test-output/
